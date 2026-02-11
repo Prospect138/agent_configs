@@ -1,0 +1,23 @@
+name: Local Config
+version: 1.0.0
+schema: v1
+models:
+  - name: qwen-smart
+    provider: ollama
+    model: qwen32-smart
+    contextLength: 16000
+    roles:
+      - chat
+
+  - name: qwen-huge
+    provider: ollama
+    model: qwen7-huge
+    contextLength: 80000
+    roles:
+      - chat
+
+  - name: qwen-completer
+    provider: ollama
+    model: qwen2.5-coder:7b
+    roles:
+      - autocomplete
